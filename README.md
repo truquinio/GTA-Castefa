@@ -23,6 +23,16 @@
 
 ---
 
+## 📸 Gameplay
+
+<div align="center">
+
+[![CASTEFA Classic — conducción por el Passeig Marítim al atardecer](assets/castefa-gameplay.webp)](https://truquinio.github.io/GTA-Castefa/)
+
+*Captura real del juego: Passeig Marítim, conducción en tercera persona y primera misión.*
+
+</div>
+
 ## 🌊 Bienvenido a CASTEFA
 
 **CASTEFA Classic** es un prototipo de videojuego de mundo abierto para navegador, inspirado en la ciudad de **Castelldefels (Barcelona)**. Reinterpreta su entorno como un pequeño sandbox tridimensional: exploración urbana, conducción, tráfico, misiones y una atmósfera mediterránea.
